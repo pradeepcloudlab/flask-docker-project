@@ -17,9 +17,9 @@ pipeline{
                 echo 'test the code'
             }
         }
-        stage('Deployment at server level'){
+        stage('final Deployment at server level'){
             steps{
-                echo 'Deploy the Code the Application -version 23'
+                echo 'Deploy the Code the Application -version 4'
             }
         }
     }
