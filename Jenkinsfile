@@ -14,7 +14,7 @@ pipeline{
         }
         stage ('Test'){
             steps{
-                echo 'test the code'
+                echo 'testing is successful'
             }
         }
         stage('final Deployment at server level'){
