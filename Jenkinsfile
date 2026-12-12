@@ -19,7 +19,7 @@ pipeline{
         }
         stage('Deployment at server level'){
             steps{
-                echo 'Deploy the Code the Application -ersion 2'
+                echo 'Deploy the Code the Application -version 23'
             }
         }
     }
