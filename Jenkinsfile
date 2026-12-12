@@ -17,7 +17,7 @@ pipeline{
                 echo 'test the code'
             }
         }
-        stage('Deploy'){
+        stage('Deployment'){
             steps{
                 echo 'Deploy the Code the Application'
             }
