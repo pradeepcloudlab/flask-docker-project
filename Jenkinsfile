@@ -17,7 +17,7 @@ pipeline{
                 echo 'test the code'
             }
         }
-        stage('Deployment'){
+        stage('Deployment at server level'){
             steps{
                 echo 'Deploy the Code the Application'
             }
